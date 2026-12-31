@@ -1,0 +1,27 @@
+﻿seat_id,committee,elected_seats,seat_ends,nominee,nominee_school,status
+FPC-1,Faculty Policy Committee,7,2027-06-30,yes,Architecture and Planning,Nominee found
+FPC-2,Faculty Policy Committee,7,2027-06-30,no,,Open
+CGP-1,Graduate Programs,6,2027-06-30,yes,"Humanities, Arts, and Social Sciences",Nominee found
+CGP-2,Graduate Programs,6,2027-06-30,yes,Science,Nominee found
+CUP-1,Undergraduate Program,7,2027-06-30,yes,Engineering,Nominee found
+CUP-2,Undergraduate Program,7,2027-06-30,yes,Management,Nominee found
+CUP-3,Undergraduate Program,7,2027-06-30,no,,Open
+CoC-1,Curricula,6,2027-06-30,yes,Architecture and Planning,Nominee found
+CoC-2,Curricula,6,2027-06-30,no,,Open
+CUAFA-1,Undergraduate Admissions and Financial Aid,6,2027-06-30,yes,"Humanities, Arts, and Social Sciences",Nominee found
+CUAFA-2,Undergraduate Admissions and Financial Aid,6,2027-06-30,yes,Science,Nominee found
+CAP-1,Academic Performance,6,2027-06-30,yes,Engineering,Nominee found
+CAP-2,Academic Performance,6,2027-06-30,no,,Open
+CAP-3,Academic Performance,6,2027-06-30,no,,Open
+CSL-1,Student Life,6,2027-06-30,yes,Science,Nominee found
+CSL-2,Student Life,6,2027-06-30,no,,Open
+COD-1,Discipline,8,2027-06-30,yes,Engineering,Nominee found
+COD-2,Discipline,8,2027-06-30,no,,Open
+COD-3,Discipline,8,2027-06-30,no,,Open
+CLS-1,Library System,6,2027-06-30,yes,"Humanities, Arts, and Social Sciences",Nominee found
+CLS-2,Library System,6,2027-06-30,yes,Computing,Nominee found
+CoN-1,Nominations,7,2027-06-30,yes,Engineering,Nominee found
+CoN-2,Nominations,7,2027-06-30,yes,Science,Nominee found
+CoN-3,Nominations,7,2027-06-30,no,,Open
+CCP-1,Campus Planning,6,2027-06-30,yes,Engineering,Nominee found
+CCP-2,Campus Planning,6,2027-06-30,yes,Management,Nominee found
