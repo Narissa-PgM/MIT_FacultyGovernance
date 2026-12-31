@@ -109,6 +109,7 @@ Run in Chrome on December 31, 2026:
 - The case team: 29 self-tests, which anyone can run on its page. A claim without a source is left out, a published rule closes an option, one signature is never enough, both sides stay in the record, and undo puts everything back.
 - The writing desk: all 180 settings of piece, tone and urgency opened, with no broken text.
 - The rules assistant: 31 questions, shown on its page. Words alone answer 21, meaning alone 26, and both together 30. I wrote the questions and the word families, so this shows the method and is not a proven score.
+- *When a rule changes*: 72 checks at 320, 390 and 1280 pixels. A change cannot be used before every question is approved, an undo restores the first wording, and the test gives the same 21, 26 and 30 afterwards.
 - Outside links: all opened on version 1.1.
 
 Not checked: Safari, Firefox, a screen reader, or a reader from MIT.
@@ -125,6 +126,8 @@ Not checked: Safari, Firefox, a screen reader, or a reader from MIT.
 - Connected tools is a simulation. Nothing is linked to a real account.
 
 ## Version
+
+1.3, December 31, 2026. The rules assistant can now take a changed rule. It shows which test questions, other rules and pages the change touches, runs the same test again, and waits for a person. The three example changes are invented.
 
 1.2, December 31, 2026. The sample now runs on today's date in Boston, shown at the top of each page. MIT's own dates never move. The agenda story follows the next real faculty meeting that still has time to be prepared: February 17, and from January 21 the one on March 17. After February 16, 2027 it stays on that day and says "Sample day". The PDFs are as of December 31, 2026. New page, *How it works*: six ways in, three layers and three uses, in one moving picture.
 
