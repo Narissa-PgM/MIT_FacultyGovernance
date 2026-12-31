@@ -70,9 +70,9 @@ The posting does not ask for these pages. They show other skills I can bring.
 | Excellent writing | Shown in this sample | 15 emails, letters and speeches here, formal letters at UAMS, and offer letters at Harvard |
 | Organization, detail and shifting priorities | In my career profile | One contact for 50+ departments, and up to 400 requests in a year |
 | Tact and discretion | In my career profile | Confidential faculty cases at Harvard FAS |
-| Robert’s Rules and parliamentary procedure (helpful) | Shown in this sample | The motion guide, built from MIT’s published rules |
-| Word, PowerPoint and other office tools (preferred) | In my career profile | Excel, and meeting materials for deans and visiting committees |
-| FileMaker, Dreamweaver and Drupal (preferred) | A gap, said plainly | Not on my list of tools. I built this website and its data by other means |
+| Robert’s Rules and parliamentary procedure (helpful) | In my career profile | Worked with them at UAMS. The motion guide here is built from MIT’s published rules |
+| Word, PowerPoint and other office tools (preferred) | In my career profile | Word, PowerPoint and Excel, and meeting materials for deans and visiting committees |
+| FileMaker, Dreamweaver and Drupal (preferred) | In my career profile | I have used all three, and I built this website from scratch |
 | Advanced degree (preferred) | A gap, said plainly | I hold 15 graduate credit hours in nonprofit management, not a degree |
 
 ## Sources
