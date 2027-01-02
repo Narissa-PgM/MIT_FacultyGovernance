@@ -130,6 +130,8 @@ Not checked: Safari, Firefox, a screen reader, or a reader from MIT.
 
 ## Version
 
+1.4.1, January 1, 2027. Links now work in a preview panel as well as on the website, and every popup on the career profile opens at its top.
+
 1.4, December 31, 2026. New page, *Tool rollout*: one duty, the faculty meeting agendas, taken through six steps from the first talk with staff to the hand-over. It has a working checker, a test with 12 practice items and 8 new ones, and a pass mark set before the test.
 
 1.3.2, December 31, 2026. Charts redrawn so that no picture says more or less than its number: seats and checks are now counted in squares, the strips on the dashboard and job pages have one square for each thing, and both charts of monthly hours use one colour rule.
